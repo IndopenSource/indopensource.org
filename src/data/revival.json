@@ -46,7 +46,7 @@
     "url": "https://github.com/BlankOn/manokwari",
     "homepage": "http://manokwari.blankonlinux.or.id/",
     "stars": 122,
-    "forks": 48,
+    "forks": 49,
     "language": "Vala",
     "topics": [],
     "license": "GPL-2.0",
@@ -200,7 +200,7 @@
     "description": "Unofficial Python 3 API wrapper to retrieve data from PDDIKTI Kemdikbudristek.",
     "url": "https://github.com/IlhamriSKY/PDDIKTI-kemdikbud-API",
     "homepage": "https://pddikti.kemdiktisaintek.go.id/",
-    "stars": 145,
+    "stars": 147,
     "forks": 29,
     "language": "Python",
     "topics": [
@@ -210,7 +210,7 @@
     ],
     "license": "NOASSERTION",
     "createdAt": "2021-04-21T07:59:57Z",
-    "updatedAt": "2026-11-26T02:35:22Z",
+    "updatedAt": "2026-12-03T01:42:19Z",
     "pushedAt": "2026-11-09T01:25:17Z",
     "archived": false,
     "disabled": false
